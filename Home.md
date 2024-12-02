@@ -22,6 +22,7 @@ This is a school project for educational purposes only and is intended to showca
 - [Post-Hardening Scan](#post-hardening-scan)
 - [Results](#results)
 - [Contributions](#contributions)
+- [Documentation](#documentation)
 
 ## Project Objectives
 The main objectives of this project are to:
