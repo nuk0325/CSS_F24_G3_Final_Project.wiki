@@ -61,15 +61,14 @@ To simulate a vulnerable system, we’ll intentionally configure certain securit
 
 ## Initial Vulnerability Scan
 1. Run an initial Nessus scan to identify baseline vulnerabilities:
-    -  Save scan results as .txt or .pdf in /scans/baseline-scan/.
 2. Document vulnerabilities in docs/initial-scan/scan-summary.md, including:
     -  A summary of high, medium, and low-severity vulnerabilities.
     -  Relevant CVE numbers and descriptions.
+
 ## Hardening Techniques
 To mitigate identified vulnerabilities, the following hardening techniques will be applied:
-
 1. User Account Management: Disable guest accounts and remove unnecessary user permissions.
-2. Service Management: Disable or remove unused services (e.g., Telnet).
+2. Service Management: Disable or remove unused services
 3. Configuration Changes: Apply strict firewall rules and enable secure SSH configurations.
 4. System Updates: Install security updates and patch known vulnerabilities.
 5. The steps taken and configurations applied are recorded in docs/hardening/os-hardening.md.
@@ -84,6 +83,7 @@ The post-hardening analysis will include:
   -  A summary of resolved and remaining vulnerabilities.
   -  Screenshots and data visualizations highlighting improvements.
   -  Conclusions on the impact of the hardening techniques.
+
 ## Contributions
 Juliana Garza: Project setup and initial VM configuration.  
 Sunwook Kang: Vulnerability introduction and initial scan.  
@@ -92,11 +92,12 @@ Joseph Montez: Post-hardening scan and results analysis.
 ## License
 This project is for academic purposes only and should not be used for any production environment or unauthorized testing.
 
-## Additional Documentation
+## Documentation
 1. Initial Setup Steps: docs/initial-setup/initial-os-setup.md
 2. Installed Software List: docs/initial-setup/software-list.md
 3. Configuration Changes: docs/initial-setup/configuration.md
-4. Scanning Tool Research: docs/initial-setup/configuration.md
-5. Vulnerability Summary: docs/initial-scan/scan-summary.md
-6. Hardening Documentation: docs/hardening/os-hardening.md
+4. Scanning Tool Research: docs/initial-setup/research-on-scanners.md
+5. Initial Scan Summary: docs/initial-scan/initial_scan.md
+6. Initial Scan Report: docs/initial-scan/initial_scan_report.html
+6. Hardening Documentation: docs/hardening/OpenSSH-update.txt, Ports.txt, apache2.txt
 7. Post-Hardening Analysis: docs/post-hardening-analysis.md
