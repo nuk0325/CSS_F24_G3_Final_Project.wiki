@@ -46,13 +46,8 @@ The main objectives of this project are to:
 
 ### Step 2: Installing Nessus
 1. Download Nessus for Ubuntu from [Tenable’s website](https://www.tenable.com/products/nessus).
-2. Install Nessus using `dpkg`:
-   ```bash
-   sudo dpkg -i Nessus-10.8.3-ubuntu1604_amd64.deb
-3. Start and enable the Nessus service:
-   ```bash
-    sudo systemctl start nessusd
-    sudo systemctl enable nessusd
+2. Install Nessus using `dpkg`
+3. Start and enable the Nessus service
 4. Complete Nessus registration via the web interface (https://localhost:8834).
 ## Vulnerability Introduction
 To simulate a vulnerable system, we’ll intentionally configure certain security weaknesses, such as:
@@ -72,7 +67,6 @@ To mitigate identified vulnerabilities, the following hardening techniques will 
 2. Service Management: Disable or remove unused services
 3. Configuration Changes: Apply strict firewall rules and enable secure SSH configurations.
 4. System Updates: Install security updates and patch known vulnerabilities.
-5. The steps taken and configurations applied are recorded in docs/hardening/os-hardening.md.
 
 ## Post-Hardening Scan
 After implementing hardening measures:  
@@ -102,3 +96,4 @@ This project is for academic purposes only and should not be used for any produc
 6. Initial Scan Report: docs/initial-scan/initial_scan_report.html
 6. Hardening Documentation: docs/hardening/OpenSSH-update.txt, Ports.txt, apache2.txt
 7. Post-Hardening Analysis: docs/post-hardening-analysis.md
+8. Scan Comparison: docs/scan-comparison.md
